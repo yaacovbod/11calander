@@ -2,3 +2,10 @@
 decolonization-video/
 english game/
 .claude/settings.local.json
+
+# projects with their own repos
+probability/
+tasks-to-sheets/
+
+# never commit student grade files
+*ציונ*
